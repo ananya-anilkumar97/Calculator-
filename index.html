@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="calculation">
+            <div class="display">
+                <input type="text" id="input" placeholder="0" disabled />
+            </div>
+            <div class="buttons">
+
+
+                <div class="numbers">
+                    
+                    <button data-number="7" class="side-button">7</button>
+                    <button data-number="8" class="side-button">8</button>
+                    <button data-number="9" class="digit-button">9</button>
+
+
+                    <button data-number="4" class="side-button" >4</button>
+                    <button data-number="5" class="side-button" >5</button>
+                    <button data-number="6" class="side-button" >6</button>
+
+
+                    <button data-number="1" class="side-button" >1</button>
+                    <button data-number="2" class="side-button" >2</button>
+                    <button data-number="3" class="side-button" >3</button>
+
+                    <button data-value="0" id="zero" class="digit-button">0</button>
+                    <button data-value="." class="digit-button">.</button>
+                    <button id="equal" class="operation-button">=</button>
+                </div>
+                
+                <div class="operators">
+
+                    <button data-number="(" class="side-button button">(</button>
+                    <button data-number=")" class="side-button button">)</button>
+                    <button id="clear"class="operation-button">AC</button>
+                    <button data-number="DEL" id="erase" class="operation-button">DEL</button>
+                    
+                    
+                    <button data-number="/" class="operation-button">/</button>
+                    <button data-number="*" class="operation-button">*</button>
+                    <button data-number="-" class="operation-button">-</button>
+                    <button data-number="+" class="operation-button">+</button>
+                    <button data-number="^" class="operation-button">^</button>
+                    <button data-number="%" class="operation-button">%</button>
+                    <button data-number="√" class="operation-button">√</button>
+                    <button data-number="3√" class="operation-button">3√</button>
+                
+
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="history">
+            <h2 id="history-title">History</h2>
+            <div id="history-content"></div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
